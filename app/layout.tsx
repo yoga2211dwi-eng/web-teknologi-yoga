@@ -3,7 +3,7 @@ import './global.css';
 import { inter } from '@/app/ui/fonts';
 
 export const metadata: Metadata = {
-  title: 'Web Teknologi - ViskaTiaFaiza',
+  title: 'Web Teknologi - Yoga Dwi Kurniawan',
   description: 'Pembelajaran Web Teknologi',
 };
 
